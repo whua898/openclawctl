@@ -1,0 +1,9 @@
+[project]
+name = "openclawctl"
+version = "0.1.0"
+description = "OpenClaw 节点配置辅助脚本（纯标准库，无第三方依赖）"
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[tool.uv]
+package = false
